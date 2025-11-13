@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    overflow: hidden; /* Prevents scrollbars from the background shapes */
+}
+
+.form-container {
+    width: 100%;
+    max-width: 500px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.input-group-text {
+    background-color: rgba(255, 255, 255, 0.25);
+    border: none;
+    color: #fff;
+}
+
+.form-control, .form-select {
+    background-color: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #fff;
+    border-radius: 0 8px 8px 0;
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: rgba(255, 255, 255, 0.25);
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.5);
+    box-shadow: none;
+}
+
+.form-select {
+    border-radius: 0 8px 8px 0;
+}
+
+/* Style for dropdown options */
+.form-select option {
+    background: #5c529a;
+    color: #fff;
+}
+
+.btn-submit {
+    background: linear-gradient(135deg, #764ba2, #667eea);
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.btn-submit:hover {
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+
+.invalid-feedback {
+    color: #ffcdd2; /* A lighter red for better contrast on the dark background */
+    background-color: rgba(200, 0, 0, 0.3);
+    padding: 5px;
+    border-radius: 5px;
+    margin-top: 5px;
+    display: none; /* Hidden by default */
+}
+
+.was-validated .form-control:invalid ~ .invalid-feedback,
+.was-validated .form-select:invalid ~ .invalid-feedback {
+    display: block; /* Show on validation */
+}
+
+/* Modal Styling */
+.modal-content {
+    background-color: #f8f9fa;
+}
